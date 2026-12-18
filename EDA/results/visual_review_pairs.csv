@@ -1,0 +1,4 @@
+﻿label,source_photo_a,source_photo_b,image_a,image_b,phash_distance,status
+early_blight,IMG_0304_JPG,IMG_0303_JPG,images/mendeley_v2/early_blight/02f3bb8cfae3af6fdb7f090f.jpg,images/mendeley_v2/early_blight/517f44a927016709d09b2621.jpg,6,suspected_same_leaf
+late_blight,IMG_1121_JPG,IMG_1120_JPG,images/mendeley_v2/late_blight/e87f645b08ee37f42fcd47a5.jpg,images/mendeley_v2/late_blight/a1962f0e374fa06b4328dc31.jpg,6,suspected_same_leaf
+target_spot,IMG_0361_JPG,IMG_0363_JPG,images/mendeley_v2/target_spot/316151c904f93dfa349dcb58.jpg,images/mendeley_v2/target_spot/2b1bd0cc0c7d3eac90e78cd0.jpg,8,suspected_same_leaf

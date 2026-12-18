@@ -1,0 +1,13 @@
+﻿reason,path,label,split,brightness,sharpness,source_aspect_ratio
+dark,images/plantvillage/late_blight/fa3cb3b425919568a1dbb57e.jpg,late_blight,train,9.102864265441895,220.16275024414062,1.0
+dark,images/plantvillage/late_blight/063a5bc9865a9eec9b7e4eac.jpg,late_blight,train,10.77159309387207,466.5223388671875,1.0
+dark,images/plantvillage/late_blight/ecf7ef20a5d5637ff66e5223.jpg,late_blight,train,12.04372787475586,468.9995422363281,1.0
+dark,images/plantvillage/late_blight/abbe11b760faa18ff8094697.jpg,late_blight,train,12.60753059387207,301.7154846191406,1.0
+bright,images/plantvillage/target_spot/58c4fdebdf3573aabbf10cfe.jpg,target_spot,train,194.4339141845703,3576.612548828125,1.0
+bright,images/plantvillage/early_blight/8b241458e9809fbf4809322f.jpg,early_blight,train,187.76866149902344,2133.634521484375,1.0
+bright,images/plantvillage/septoria_leaf_spot/dbe429331400a677720dc977.jpg,septoria_leaf_spot,train,186.6640625,2592.4580078125,1.0
+bright,images/plantvillage/tomato_yellow_leaf_curl_virus/b6796eb09b8cdd433f6464c7.jpg,tomato_yellow_leaf_curl_virus,train,185.81976318359375,383.92218017578125,1.0
+low_sharpness,images/plantvillage/tomato_yellow_leaf_curl_virus/f477cbf4faa755caa0d3c99a.jpg,tomato_yellow_leaf_curl_virus,train,112.30360412597656,17.165559768676758,1.0
+low_sharpness,images/plantvillage/tomato_yellow_leaf_curl_virus/c8fc262e508d0806d0d5ad77.jpg,tomato_yellow_leaf_curl_virus,train,122.51421356201172,18.69990348815918,1.0
+low_sharpness,images/plantvillage/tomato_yellow_leaf_curl_virus/36dc0515db23a828c9aa240c.jpg,tomato_yellow_leaf_curl_virus,train,131.45030212402344,42.83470916748047,1.0
+low_sharpness,images/plantvillage/tomato_yellow_leaf_curl_virus/7780628e2495835afad2f93c.jpg,tomato_yellow_leaf_curl_virus,validation,119.13487243652344,45.40904235839844,1.0

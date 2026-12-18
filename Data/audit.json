@@ -1,0 +1,317 @@
+{
+  "image_format": "JPEG RGB 256x256",
+  "seed": 42,
+  "labels": {
+    "bacterial_spot": 0,
+    "early_blight": 1,
+    "healthy": 2,
+    "late_blight": 3,
+    "leaf_mold": 4,
+    "septoria_leaf_spot": 5,
+    "spider_mites": 6,
+    "target_spot": 7,
+    "tomato_mosaic_virus": 8,
+    "tomato_yellow_leaf_curl_virus": 9
+  },
+  "source_counts": {
+    "plantvillage": 18160,
+    "mendeley_v2": 731
+  },
+  "split_counts": {
+    "mendeley_v2": {
+      "excluded": 616,
+      "external_test": 115
+    },
+    "plantvillage": {
+      "train": 12705,
+      "test": 2726,
+      "validation": 2729
+    }
+  },
+  "class_counts": [
+    {
+      "source": "mendeley_v2",
+      "split": "excluded",
+      "label": "bacterial_spot",
+      "count": 5
+    },
+    {
+      "source": "mendeley_v2",
+      "split": "excluded",
+      "label": "black_spot",
+      "count": 148
+    },
+    {
+      "source": "mendeley_v2",
+      "split": "excluded",
+      "label": "early_blight",
+      "count": 4
+    },
+    {
+      "source": "mendeley_v2",
+      "split": "excluded",
+      "label": "healthy",
+      "count": 116
+    },
+    {
+      "source": "mendeley_v2",
+      "split": "excluded",
+      "label": "late_blight",
+      "count": 20
+    },
+    {
+      "source": "mendeley_v2",
+      "split": "excluded",
+      "label": "leaf_mold",
+      "count": 61
+    },
+    {
+      "source": "mendeley_v2",
+      "split": "excluded",
+      "label": "multiple_labels",
+      "count": 240
+    },
+    {
+      "source": "mendeley_v2",
+      "split": "excluded",
+      "label": "target_spot",
+      "count": 2
+    },
+    {
+      "source": "mendeley_v2",
+      "split": "excluded",
+      "label": "unlabeled",
+      "count": 20
+    },
+    {
+      "source": "mendeley_v2",
+      "split": "external_test",
+      "label": "bacterial_spot",
+      "count": 1
+    },
+    {
+      "source": "mendeley_v2",
+      "split": "external_test",
+      "label": "early_blight",
+      "count": 2
+    },
+    {
+      "source": "mendeley_v2",
+      "split": "external_test",
+      "label": "healthy",
+      "count": 71
+    },
+    {
+      "source": "mendeley_v2",
+      "split": "external_test",
+      "label": "late_blight",
+      "count": 12
+    },
+    {
+      "source": "mendeley_v2",
+      "split": "external_test",
+      "label": "leaf_mold",
+      "count": 25
+    },
+    {
+      "source": "mendeley_v2",
+      "split": "external_test",
+      "label": "target_spot",
+      "count": 4
+    },
+    {
+      "source": "plantvillage",
+      "split": "test",
+      "label": "bacterial_spot",
+      "count": 319
+    },
+    {
+      "source": "plantvillage",
+      "split": "test",
+      "label": "early_blight",
+      "count": 149
+    },
+    {
+      "source": "plantvillage",
+      "split": "test",
+      "label": "healthy",
+      "count": 239
+    },
+    {
+      "source": "plantvillage",
+      "split": "test",
+      "label": "late_blight",
+      "count": 286
+    },
+    {
+      "source": "plantvillage",
+      "split": "test",
+      "label": "leaf_mold",
+      "count": 144
+    },
+    {
+      "source": "plantvillage",
+      "split": "test",
+      "label": "septoria_leaf_spot",
+      "count": 266
+    },
+    {
+      "source": "plantvillage",
+      "split": "test",
+      "label": "spider_mites",
+      "count": 252
+    },
+    {
+      "source": "plantvillage",
+      "split": "test",
+      "label": "target_spot",
+      "count": 211
+    },
+    {
+      "source": "plantvillage",
+      "split": "test",
+      "label": "tomato_mosaic_virus",
+      "count": 56
+    },
+    {
+      "source": "plantvillage",
+      "split": "test",
+      "label": "tomato_yellow_leaf_curl_virus",
+      "count": 804
+    },
+    {
+      "source": "plantvillage",
+      "split": "train",
+      "label": "bacterial_spot",
+      "count": 1488
+    },
+    {
+      "source": "plantvillage",
+      "split": "train",
+      "label": "early_blight",
+      "count": 700
+    },
+    {
+      "source": "plantvillage",
+      "split": "train",
+      "label": "healthy",
+      "count": 1113
+    },
+    {
+      "source": "plantvillage",
+      "split": "train",
+      "label": "late_blight",
+      "count": 1337
+    },
+    {
+      "source": "plantvillage",
+      "split": "train",
+      "label": "leaf_mold",
+      "count": 664
+    },
+    {
+      "source": "plantvillage",
+      "split": "train",
+      "label": "septoria_leaf_spot",
+      "count": 1239
+    },
+    {
+      "source": "plantvillage",
+      "split": "train",
+      "label": "spider_mites",
+      "count": 1172
+    },
+    {
+      "source": "plantvillage",
+      "split": "train",
+      "label": "target_spot",
+      "count": 982
+    },
+    {
+      "source": "plantvillage",
+      "split": "train",
+      "label": "tomato_mosaic_virus",
+      "count": 261
+    },
+    {
+      "source": "plantvillage",
+      "split": "train",
+      "label": "tomato_yellow_leaf_curl_virus",
+      "count": 3749
+    },
+    {
+      "source": "plantvillage",
+      "split": "validation",
+      "label": "bacterial_spot",
+      "count": 320
+    },
+    {
+      "source": "plantvillage",
+      "split": "validation",
+      "label": "early_blight",
+      "count": 151
+    },
+    {
+      "source": "plantvillage",
+      "split": "validation",
+      "label": "healthy",
+      "count": 239
+    },
+    {
+      "source": "plantvillage",
+      "split": "validation",
+      "label": "late_blight",
+      "count": 286
+    },
+    {
+      "source": "plantvillage",
+      "split": "validation",
+      "label": "leaf_mold",
+      "count": 144
+    },
+    {
+      "source": "plantvillage",
+      "split": "validation",
+      "label": "septoria_leaf_spot",
+      "count": 266
+    },
+    {
+      "source": "plantvillage",
+      "split": "validation",
+      "label": "spider_mites",
+      "count": 252
+    },
+    {
+      "source": "plantvillage",
+      "split": "validation",
+      "label": "target_spot",
+      "count": 211
+    },
+    {
+      "source": "plantvillage",
+      "split": "validation",
+      "label": "tomato_mosaic_virus",
+      "count": 56
+    },
+    {
+      "source": "plantvillage",
+      "split": "validation",
+      "label": "tomato_yellow_leaf_curl_virus",
+      "count": 804
+    }
+  ],
+  "duplicate_links": {
+    "exact_bytes": 28,
+    "near_duplicate": 872,
+    "same_mendeley_photo": 429
+  },
+  "exclusions": {
+    "no_matching_annotation": 20,
+    "source_photo_variant": 190,
+    "multiple_annotation_classes": 240,
+    "label_outside_model": 148,
+    "conflicting_labels": 2,
+    "duplicate_within_external": 16
+  },
+  "target_spot_untrusted_leaf_ids": 1404
+}

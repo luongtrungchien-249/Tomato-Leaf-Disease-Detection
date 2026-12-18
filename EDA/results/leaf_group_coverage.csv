@@ -1,0 +1,11 @@
+﻿label,trusted_leaf_id,filename_leaf_only,unresolved_leaf_identity,total,unresolved_pct
+bacterial_spot,2127,0,0,2127,0.0
+early_blight,999,0,1,1000,0.1
+healthy,999,589,3,1591,0.2
+late_blight,920,773,216,1909,11.3
+leaf_mold,952,0,0,952,0.0
+septoria_leaf_spot,1000,0,771,1771,43.5
+spider_mites,1676,0,0,1676,0.0
+target_spot,0,0,1404,1404,100.0
+tomato_mosaic_virus,0,0,373,373,100.0
+tomato_yellow_leaf_curl_virus,2738,0,2619,5357,48.9

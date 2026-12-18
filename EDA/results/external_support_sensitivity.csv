@@ -1,0 +1,7 @@
+﻿label,current_images,scenario_images,current_recall_step_pp,scenario_recall_step_pp
+bacterial_spot,1,1,100.0,100.0
+early_blight,2,1,50.0,100.0
+late_blight,12,11,8.3,9.1
+leaf_mold,25,25,4.0,4.0
+target_spot,4,3,25.0,33.3
+healthy,71,71,1.4,1.4
